@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+ul {
+    list-style: none;
+    justify-content: center;
+    text-align: center;
+}
+li {
+    display: inline-block;
+    position: relative;
+    vertical-align: middle;
+    margin: 0 70px 0 80px;
+    font-weight: 500;
+}
+header{
+    position: sticky;
+    text-align: center; 
+    margin-top: 15px;
+    font-size: 13px;
+}
+#sec01{
+    height: 78vh;
+    background-image: url(header-bg.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    position: relative;
+}
+#textoft{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+#textoft p{
+    font-size: 75px;
+    color: white;
+    font-family: Playfair;
+}
+#textoft span{
+    font-size: 20px;
+    color: white;
+    letter-spacing: 1.5px;
+    font-family: Playfair;
+}
+hr{
+    margin-top: -40px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.booktable {
+    position: fixed;
+}
+.booktable img{
+    position: fixed;
+    right: 0;
+    top: 40%;
+    text-align: right;
+}
+.booktable p {
+    position: relative;
+    rotate: 270deg;
+    transform: translate(-330px, 1830px);
+    color: black;
+    font-size: 13px;
+    z-index: 1;
+}
+.booktable:hover p{
+    transform: rotate(90deg) 
+    translate(1820px, 330px);
+    transition: 0.3s;
+}
+.viewmenu{
+    position: fixed;
+}
+.viewmenu img{
+    position: fixed;
+    left: 0;
+    top: 40%;
+    text-align: left;
+}
+.viewmenu p {
+    position: absolute;
+    transform: rotate(90deg);
+    color: black;
+    width: 100px;
+    font-size: 13px;
+    z-index: 9999;
+    top: 350px;
+}
+.viewmenu:hover p{
+    transform: rotate(0); 
+    transition: 0.3s;
+    left: 15px;
+    top: 325px;
+}
+.div1{
+    display: inline-block;
+    width: 500px;
+    margin-left: 20%;
+    vertical-align: top;
+    margin-top: 300px;
+}
+.b1{
+    top: 2;
+    background-color: burlywood;
+    color: white;
+    font-size: 20px;
+    padding: 3%;
+    margin-top: 30px;
+    border-color: burlywood;
+}
+.b1:hover {
+    background-color: white;
+    color: burlywood;
+    border-color: burlywood;
+    transition: 0.2s;
+}
+.div2{
+    display: inline-block;
+    background-color: #faf5f0;
+    text-align: center;
+    width: 600px;
+}
+.div1 h1{
+    font-size: 60px;
+    font-family: Playfair;
+    font-weight: 300;
+    line-height: 5rem;
+}
+.div2 h1{
+    font-weight: 100;
+    font-family: Playfair;
+    margin: 50px;
+}
+.preco{
+    font-weight: 650;
+    margin: 10px;
+}
+.legenda{
+    margin-bottom: 30px;
+    color: #6d6c6c;
+}
+.img1{
+    position: absolute;
+    margin-left: 20%;
+    margin-top: -4%;
+}
+.img2{
+    position: absolute;
+    margin-top: 18%;
+    margin-left: 50.5%;
+}
+.img3{
+    position: absolute;
+    margin-top: 40%;
+    margin-left: 25.25%;
+}
+.img4{
+    position: absolute;
+    margin-left: 50.5%;
+    margin-top: 49%;
+}
+.div3{
+    margin-top: 87%;
+    margin-left: 20%;
+    width: 630px;
+    text-align: center;
+    padding-top: 5%;
+    background-color: #faf5f0;
+    display: inline-block;
+}
+input{
+    padding: 2%;
+    border: 0;
+    margin-bottom: 2%;
+}
+select{
+    padding: 2%;
+    border: 0;
+    margin-bottom: 2%;
+}
+.in1{
+    width: 450px;
+    margin-top: 2%;
+}
+.in2{
+    width: 200px;
+    margin-right: 4%;
+    margin-left: 4%;
+    margin-top: 2%;
+}
+textarea{
+    width: 450px;
+    padding: 2%;
+    border: 0;
+    margin-top: 2%;
+    padding-bottom: 15%;
+}
+.b2{
+    background-color: black;
+    font-size: 18px;
+    padding: 1.25%;
+    padding-left: 5%;
+    padding-right: 5%;
+    border-color: black;
+    color: white;
+    margin-top: 30px;
+    margin-left: 40%;
+    margin-bottom: 35%;
+}
+.b2:hover{
+    background-color: #faf5f0;
+    color: burlywood;
+    border-color: burlywood;
+    transition: 0.2s; 
+}
+.div4{
+    display: inline-block;
+    width: 500px;
+    margin-left: 5%;
+    vertical-align: top;
+    margin-top: 90%;
+}
+.div4 h1{
+    font-size: 60px;
+    font-family: Playfair;
+    font-weight: 300;
+    line-height: 5rem;
+}
+.div5{
+    display: inline-block;
+    width: 500px;
+    margin-left: 20%;
+    margin-top: 100px;
+}
+.div5 h1{
+    font-size: 60px;
+    font-family: Playfair;
+    font-weight: 300;
+    line-height: 5rem;
+    word-spacing: 300px;
+    margin-bottom: 5%;
+}
+p{
+    color: grey;
+    line-height: 2rem;
+}
+.div5 p {
+    margin-bottom: 8%;
+}
+.div6{
+    margin-left: 20%;
+}
+.chef{
+    position: absolute;
+    margin-left: 50%;
+    margin-top: -5%;
+}
+#sec02{
+    margin-top: 10%;
+    height: 40vh;
+    background-image: url(callaction-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    position: relative;
+}
+#textoft2{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+#textoft2 p{
+    font-size: 45px;
+    color: white;
+    font-family: Playfair;
+    text-align: center;
+}
+#textoft2 span{
+    font-size: 20px;
+    color: white;
+    letter-spacing: 1.5px;
+    font-family: Playfair;
+}
+.setae{
+    position: absolute;
+    margin-top: 10%;
+    margin-left: 20%;
+}
+.setad{
+    position: absolute;
+    margin-left: 77%;
+    margin-top: 10%;
+}
+.div7{
+    display: inline-block;
+    margin-top: 10%;
+    margin-left: 20%;
+    width: 540px;
+    background-color: #e2e2e2;
+    text-align: center;
+    margin-bottom: 10%;
+}
+.div7 img{
+    margin-top: 45%;
+}
+.div7 h1{
+    margin-top: 5%;
+    font-size: 30px;
+    font-weight: 500;
+}
+.div7 p{
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 5%;
+    font-size: 11px;
+    padding-bottom: 30%;
+}
+.div8{
+    display: inline-block;
+    width: 500px;
+    margin-left: 5%;
+    vertical-align: top;
+    margin-top: 90%;
+    margin-top: 13%;
+}
+.div8 h1{
+    font-size: 60px;
+    font-family: Playfair;
+    font-weight: 300;
+    line-height: 4rem;
+    word-spacing: 300px;
+    margin-bottom: 5%;
+}
+.div8 p{
+    color: grey;
+    line-height: 2rem;
+}
+.espc{
+    margin-bottom: 5%;
+}
